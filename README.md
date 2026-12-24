@@ -1,5 +1,3 @@
-# networking-fundamentals
-Networking notes, concepts, and practical exercises/ small projects.
 # Networking Fundamentals
 
 A personal collection of networking concepts, technical notes, and practical exercises developed while studying networking fundamentals.
